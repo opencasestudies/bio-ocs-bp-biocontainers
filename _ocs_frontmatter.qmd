@@ -182,7 +182,7 @@ Both the Docker Engine and Docker CLI are provided through Docker Desktop. So ev
 
 :::
 
-<u>It will also be helpful to be have the following skills:</u>
+<u>It will also be helpful to have the following skills:</u>
 
 * ability to navigate file systems. Please use or review the [Software Carpentry "Navigating Files and Directories" tutorial](https://swcarpentry.github.io/shell-novice/02-filedir.html) if needed.
 * basic R skills (many introductory courses can be found online, including [this one](https://hutchdatascience.org/Intro_to_R/))
